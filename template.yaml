@@ -13,7 +13,7 @@ metadata:
 spec:
   source:
     forge: github
-    repo: tibrezus/harmostes-template-pr-review
+    repo: Harmostes/harmostes-template-pr-review
     path: template.yaml
     branch: main
     secretRef:
